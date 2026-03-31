@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Products | NexaMart Ltd</title>
+    <link rel="stylesheet" href="gallery.css">
+    <link rel="stylesheet" href="shoppingcart.css">
+</head>
+<body>
+
+    <!-- Shopping Cart Icon -->
+<div class="cart-icon" id="cartIcon">
+    🛒 Cart <span id="cartCount" class="cart-count">0</span>
+</div>
+
+<!-- Shopping Cart Modal -->
+<div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+        <span class="close-cart" id="closeCart">&times;</span>
+        <h3>Your Shopping Cart</h3>
+        <div id="cartItems"></div>
+        <div id="cartTotal" class="cart-total">Total: $0.00</div>
+        <div class="cart-buttons">
+            <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+            <button id="clearCartBtn" class="clear-cart-btn">Clear Cart</button>
+        </div>
+    </div>
+</div>
+
+<header>
+    <h1>NexaMart Ltd</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Products</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="gallery-header">
+    <h2>Our Products</h2>
+</section>
+
+<section class="gallery">
+    <div class="gallery-grid">
+        <!-- Product 1 -->
+        <div class="gallery-card">
+            <img src="product1.jpg" alt="Eco Smart Watch" onerror="this.src='https://via.placeholder.com/250x200'">
+            <h3>Eco Smart Watch</h3>
+            <p>Solar-powered smart watch with health tracking</p>
+            <p class="price">$199.99</p>
+            <button class="add-to-cart" data-name="Eco Smart Watch" data-price="199.99">Add to Cart</button>
+        </div>
+        
+        <!-- Product 2 -->
+        <div class="gallery-card">
+            <img src="product2.jpg" alt="Solar Power Bank" onerror="this.src='https://via.placeholder.com/250x200'">
+            <h3>Solar Power Bank</h3>
+            <p>10,000mAh portable charger with solar panel</p>
+            <p class="price">$49.99</p>
+            <button class="add-to-cart" data-name="Solar Power Bank" data-price="49.99">Add to Cart</button>
+        </div>
+        
+        <!-- Product 3 -->
+        <div class="gallery-card">
+            <img src="product3.jpg" alt="Eco Speaker" onerror="this.src='https://via.placeholder.com/250x200'">
+            <h3>Eco Bluetooth Speaker</h3>
+            <p>Made from recycled materials, 20hr battery</p>
+            <p class="price">$79.99</p>
+            <button class="add-to-cart" data-name="Eco Speaker" data-price="79.99">Add to Cart</button>
+        </div>
+        
+        <!-- Product 4 -->
+        <div class="gallery-card">
+            <img src="product4.jpg" alt="Smart Home Hub" onerror="this.src='https://via.placeholder.com/250x200'">
+            <h3>Smart Home Hub</h3>
+            <p>Control all your smart devices</p>
+            <p class="price">$149.99</p>
+            <button class="add-to-cart" data-name="Smart Home Hub" data-price="149.99">Add to Cart</button>
+        </div>
+        
+        <!-- Product 5 -->
+        <div class="gallery-card">
+            <img src="product5.jpg" alt="Fitness Tracker" onerror="this.src='https://via.placeholder.com/250x200'">
+            <h3>Eco Fitness Tracker</h3>
+            <p>Track steps, sleep, and heart rate</p>
+            <p class="price">$89.99</p>
+            <button class="add-to-cart" data-name="Eco Fitness Tracker" data-price="89.99">Add to Cart</button>
+        </div>
+        
+        <!-- Product 6 -->
+        <div class="gallery-card">
+            <img src="product6.jpg" alt="Wireless Charger" onerror="this.src='https://via.placeholder.com/250x200'">
+            <h3>Wireless Charger</h3>
+            <p>3-in-1 charging station</p>
+            <p class="price">$69.99</p>
+            <button class="add-to-cart" data-name="Wireless Charger" data-price="69.99">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> NexaMart Ltd</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

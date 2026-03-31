@@ -1,0 +1,178 @@
+/* CONTACT PAGE CSS */
+
+/* Header */
+header {
+    background: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Header */
+.contact-header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f5f5f5;
+}
+
+.contact-header h2 {
+    color: #003366;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    color: #666;
+}
+
+/* Contact Container */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+/* Contact Form */
+.contact-form {
+    flex: 2;
+    min-width: 300px;
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.contact-form h3 {
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #003366;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #4CAF50;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.btn:hover {
+    background: #45a049;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #003366;
+}
+
+.submit-btn:hover {
+    background: #002244;
+}
+
+.browse-btn {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Contact Information */
+.contact-info {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-info h3 {
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    color: #666;
+    text-align: left;
+}
+
+.contact-info strong {
+    color: #003366;
+}
+
+/* Footer */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+    
+    .contact-form,
+    .contact-info {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
